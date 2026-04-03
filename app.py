@@ -14,7 +14,7 @@ MAIL_USE_TLS = True
 
 # Gmail App details
 MAIL_USERNAME = 'alfredprosperselvalie@gmail.com'         # your Gmail address
-MAIL_PASSWORD = 'jrnf mtvz pwzq awsf'            # Gmail app password (recommended)
+MAIL_PASSWORD = ''            # Gmail app password (recommended)
 MAIL_DEFAULT_SENDER = 'alfredprosperselvalie@gmail.com'   # sender shown in email
 RECIPIENT = 'alfredprosperselvalie@gmail.com'            # where form emails should be delivered
 # -------------------------------------------------------------
